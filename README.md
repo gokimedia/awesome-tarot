@@ -48,6 +48,7 @@ Maintained by [Deckaura](https://deckaura.com) — free tarot tools and 78-card 
 - [Moon Phase Today](https://deckaura.com/pages/moon-phase-today)
 - [Mayan Astrology Calculator](https://deckaura.com/pages/mayan-astrology-calculator)
 - [Chinese Zodiac Calculator](https://deckaura.com/pages/chinese-zodiac-calculator)
+- [Zodiac Sign Calculator by Birthday](https://z-ax.com/psychicchat/zodiac-sign-calculator/) - Western sign, element, ruler and matching tarot card from a birth date, with cusp warning and two-birthday compatibility
 - [Vedic Birth Chart](https://deckaura.com/pages/vedic-astrology-chart)
 - [Zodiac Compatibility](https://deckaura.com/pages/zodiac-compatibility)
 - [Rune Reading](https://deckaura.com/pages/rune-reading)
