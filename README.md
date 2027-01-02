@@ -39,6 +39,7 @@ Maintained by [Deckaura](https://deckaura.com) — free tarot tools and 78-card 
 - [Tarot Combination Calculator](https://deckaura.com/pages/tarot-combination-calculator) — Two-card pairings
 - [Tarot Questions Guide](https://deckaura.com/pages/tarot-questions) — What to ask
 - [Tarot Spreads Guide](https://deckaura.com/pages/tarot-spreads) — Spread patterns
+- [Hey Karma — Read Your Own Cards](https://heykarma.app/en/practices/own-tarot) — Enter cards from your own spread or try a sample three-card layout without an account.
 
 ## Astrology & Divination Tools
 
